@@ -17,6 +17,7 @@ Từ lần sau app tự báo khi có bản mới.
 |---|:---:|:---:|
 | Ghim bản đồ theo vùng: đền, quái lớn, rương quý, Korok, làng, cửa hàng | ✓ | ✓ |
 | Ẩn chỗ đã tìm ra, dọn ghim thừa | ✓ | ✓ |
+| Theo dõi 76 nhiệm vụ phụ và 42 nhiệm vụ đền: chưa nhận, đang làm tới bước nào, đã xong | ✓ | ✓ |
 | Xem chỉ số và túi đồ | ✓ | ✓ |
 | Sửa tim, sửa đầy độ bền | ✓ | ✓ |
 | Thêm 3 vũ khí, 3 cung | ✓ | ✓ |
@@ -25,6 +26,7 @@ Từ lần sau app tự báo khi có bản mới.
 | Thể lực, Rupee, Mons, sức mạnh Nhà vô địch | | ✓ |
 | Sửa vũ khí, độ bền, hiệu ứng; thêm, đổi, xóa đồ không giới hạn | | ✓ |
 | Chỉnh nhanh: đầy tên, nguyên liệu 999, mở rộng túi đồ… | | ✓ |
+| Hướng dẫn chi tiết từng nhiệm vụ, ghim nơi nhận lên bản đồ | | ✓ |
 | Ngựa: đổi loại, yên, dây cương, tên | | ✓ |
 | Dịch chuyển tới tháp, làng, đền | | ✓ |
 | Ghim toàn bản đồ | | ✓ |
