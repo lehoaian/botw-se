@@ -26,7 +26,6 @@ Từ lần sau app tự báo khi có bản mới.
 | Sửa vũ khí, độ bền, hiệu ứng; thêm, đổi, xóa đồ không giới hạn | | ✓ |
 | Chỉnh nhanh: đầy tên, nguyên liệu 999, mở rộng túi đồ… | | ✓ |
 | Ngựa: đổi loại, yên, dây cương, tên | | ✓ |
-| Lấy hết Korok, hạ hết Hinox, Talus, Molduga, đi hết địa điểm | | ✓ |
 | Dịch chuyển tới tháp, làng, đền | | ✓ |
 | Ghim toàn bản đồ | | ✓ |
 
