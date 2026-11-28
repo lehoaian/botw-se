@@ -47,5 +47,4 @@ Nhận tùy chỉnh và làm app sửa save cho các game Switch: liên hệ Tel
 
 - App tự backup save trước mỗi lần lưu, xem ở mục **Backup** trong app.
 - Đóng hẳn game trước khi sửa.
-- Icon món đồ lấy từ [savegame editor của Marc Robledo](https://github.com/marcrobledo/savegame-editors). Font Be Vietnam Pro (SIL OFL).
 - App không liên quan đến Nintendo.
