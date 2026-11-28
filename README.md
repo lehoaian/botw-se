@@ -1,2 +1,46 @@
-# botw-se
-BotW SE - Switch homebrew save editor for Zelda: Breath of the Wild
+<p align="center"><img src="icon.jpg" width="128" alt="BotW SE"></p>
+
+<h1 align="center">BotW SE</h1>
+<p align="center">Sửa save Zelda: Breath of the Wild ngay trên Nintendo Switch</p>
+
+## Tải về
+
+Tải `botw-se.nro` ở mục [Releases](../../releases/latest) rồi chép vào thư mục `/switch/` trên thẻ nhớ.
+
+Mở app: đóng hẳn BotW, **giữ R** khi mở một game bất kỳ để vào Homebrew Menu, chọn **BotW SE**.
+
+Từ lần sau app tự báo khi có bản mới.
+
+## Tính năng
+
+| | Free | Pro |
+|---|:---:|:---:|
+| Ghim bản đồ theo vùng: đền, quái lớn, rương quý, Korok, làng, cửa hàng | ✓ | ✓ |
+| Ẩn chỗ đã tìm ra, dọn ghim thừa | ✓ | ✓ |
+| Xem chỉ số và túi đồ | ✓ | ✓ |
+| Sửa tim | ✓ | ✓ |
+| Backup, khôi phục, tự cập nhật | ✓ | ✓ |
+| Thể lực, Rupee, Mons, sức mạnh Nhà vô địch | | ✓ |
+| Sửa vũ khí, độ bền, hiệu ứng; thêm, đổi, xóa đồ | | ✓ |
+| Chỉnh nhanh: đầy tên, nguyên liệu 999, mở rộng túi đồ… | | ✓ |
+| Dịch chuyển tới tháp, làng, đền | | ✓ |
+| Ghim toàn bản đồ | | ✓ |
+
+## Mua Pro
+
+**30.000đ**, mua một lần.
+
+1. Mở màn **License** trong app, ghi lại **mã máy** (8 ký tự).
+2. Quét mã QR trong app hoặc liên hệ Telegram **[@lehoaian](https://t.me/lehoaian)**.
+3. Nhận key 8 số, nhập vào màn License.
+
+Key gắn với máy, không dùng được trên máy khác.
+
+Nhận tùy chỉnh và làm app sửa save cho các game Switch: liên hệ Telegram **[@lehoaian](https://t.me/lehoaian)**.
+
+## Lưu ý
+
+- App tự backup save trước mỗi lần lưu, xem ở mục **Backup** trong app.
+- Đóng hẳn game trước khi sửa.
+- Icon món đồ lấy từ [savegame editor của Marc Robledo](https://github.com/marcrobledo/savegame-editors). Font Be Vietnam Pro (SIL OFL).
+- App không liên quan đến Nintendo.
