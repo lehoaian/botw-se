@@ -18,11 +18,15 @@ Từ lần sau app tự báo khi có bản mới.
 | Ghim bản đồ theo vùng: đền, quái lớn, rương quý, Korok, làng, cửa hàng | ✓ | ✓ |
 | Ẩn chỗ đã tìm ra, dọn ghim thừa | ✓ | ✓ |
 | Xem chỉ số và túi đồ | ✓ | ✓ |
-| Sửa tim | ✓ | ✓ |
+| Sửa tim, sửa đầy độ bền | ✓ | ✓ |
+| Thêm 3 vũ khí, 3 cung | ✓ | ✓ |
+| Chỉ số gốc của từng món: công, bền, chặn, phòng thủ, hồi tim | ✓ | ✓ |
 | Backup, khôi phục, tự cập nhật | ✓ | ✓ |
 | Thể lực, Rupee, Mons, sức mạnh Nhà vô địch | | ✓ |
-| Sửa vũ khí, độ bền, hiệu ứng; thêm, đổi, xóa đồ | | ✓ |
+| Sửa vũ khí, độ bền, hiệu ứng; thêm, đổi, xóa đồ không giới hạn | | ✓ |
 | Chỉnh nhanh: đầy tên, nguyên liệu 999, mở rộng túi đồ… | | ✓ |
+| Ngựa: đổi loại, yên, dây cương, tên | | ✓ |
+| Lấy hết Korok, hạ hết Hinox, Talus, Molduga, đi hết địa điểm | | ✓ |
 | Dịch chuyển tới tháp, làng, đền | | ✓ |
 | Ghim toàn bản đồ | | ✓ |
 
