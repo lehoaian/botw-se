@@ -35,11 +35,11 @@ Từ lần sau app tự báo khi có bản mới.
 
 **30.000đ**, mua một lần.
 
-1. Mở màn **License** trong app, ghi lại **mã máy** (8 ký tự).
-2. Quét mã QR trong app hoặc liên hệ Telegram **[@lehoaian](https://t.me/lehoaian)**.
-3. Nhận key 8 số, nhập vào màn License.
+1. Mở màn **License** trong app.
+2. Quét mã QR bằng điện thoại, chuyển khoản trên trang vừa mở.
+3. Key hiện ngay trên trang, nhập vào màn License.
 
-Key gắn với máy, không dùng được trên máy khác.
+Key gắn với máy, không dùng được trên máy khác. Cần hỗ trợ: Telegram **[@lehoaian](https://t.me/lehoaian)**.
 
 Nhận tùy chỉnh và làm app sửa save cho các game Switch: liên hệ Telegram **[@lehoaian](https://t.me/lehoaian)**.
 
